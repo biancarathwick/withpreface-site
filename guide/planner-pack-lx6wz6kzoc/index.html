@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Planner pack | Preface</title>
+<link rel="icon" type="image/png" href="/preface-knot-unlettered.png">
+<style>
+:root{--ink:#111;--soft:#555;--butter:#F0E6A5;--verm:#D83D2D;--corn:#A6B9E8;--hair:#d9d9d9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--verm)}
+.wrap{max-width:860px;margin:0 auto;padding-inline:max(5vw,18px)}
+header{background:var(--butter);padding-block:clamp(28px,5vw,64px)}
+.mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:clamp(24px,5vw,48px);font-size:15px}
+.mast b{font-size:26px;letter-spacing:-.02em}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--verm);margin:0 0 10px}
+h1{font-size:clamp(42px,8vw,84px);line-height:.95;letter-spacing:-.03em;margin:0 0 18px}
+.dek{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:38ch;margin:0}
+nav.toc{border-bottom:1px solid var(--hair);padding-block:18px;font-size:15px}
+nav.toc ol{margin:0;padding-left:1.2em;columns:2;column-gap:32px}
+section{padding-block:clamp(28px,5vw,52px);border-bottom:1px solid var(--hair)}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.05;letter-spacing:-.025em;margin:0 0 14px}
+h2 span{color:var(--verm)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15.5px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--hair)}
+th{border-bottom:1px solid var(--ink);font-weight:700}
+td.blank{min-width:90px;background:repeating-linear-gradient(0deg,transparent 0 22px,#eee 22px 23px)}
+.note{background:var(--butter);padding:14px 16px;font-size:15.5px}
+.prompt{background:var(--ink);color:#fff;padding:20px;font-size:16px;line-height:1.5;margin:16px 0}
+button.copy{font:inherit;font-size:15px;padding:10px 16px;background:var(--ink);color:#fff;border:1px solid var(--ink);cursor:pointer}
+.prompt + button.copy{background:var(--verm);border-color:var(--verm)}
+.marks b{display:inline-block;min-width:1.4em;text-align:center;background:var(--corn);margin-right:4px}
+footer{padding-block:32px;font-size:14px;color:var(--soft)}
+@media(max-width:640px){
+ nav.toc ol{columns:1}
+ table,thead,tbody,tr,th,td{display:block;width:auto}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ tr{border-top:1px solid var(--ink);padding:10px 0}
+ td{border:0;padding:2px 0 6px}
+ td[data-label]::before{content:attr(data-label);display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+ td.blank{min-height:28px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="mast"><b>preface</b><span>Subscriber pack</span></div>
+ <p class="kicker">Decoded · The Planner pack</p>
+ <h1>The Planner pack</h1>
+ <p class="dek">Everything you need to compare planner proposals and run the interviews. Copy it, fill it in, decide.</p>
+</div></header>
+<main>
+<nav class="toc"><div class="wrap"><ol>
+ <li><a href="#grid">The comparison grid</a></li>
+ <li><a href="#example">The grid in use</a></li>
+ <li><a href="#ai">Let AI fill it in</a></li>
+ <li><a href="#scorecard">The interview scorecard</a></li>
+</ol></div></nav>
+
+<section id="grid"><div class="wrap">
+ <h2><span>1.</span> The comparison grid</h2>
+ <p>One column per proposal. Fill each cell with what the proposal says, or write "missing." Missing is a finding.</p>
+ <p><button class="copy" data-copy="grid" type="button">Copy the grid for Google Sheets or Excel</button></p>
+ <table>
+  <thead><tr><th>Row</th><th>Pull out</th><th>Planner A</th><th>Planner B</th><th>Planner C</th></tr></thead>
+  <tbody>
+   <tr><td><b>Scope</b></td><td data-label="Pull out">Who builds the timeline. Which vendors they find and which they manage. Hours on site on the day. Meetings and site visits included.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Fee</b></td><td data-label="Pull out">Flat, percentage, or a minimum plus a percentage. What happens to it if your guest count or budget moves.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Exclusions</b></td><td data-label="Pull out">Travel, day-of assistants, overtime, extra visits, anything labeled an add-on.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Payment</b></td><td data-label="Pull out">Deposit, schedule, and what's refundable.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Exit</b></td><td data-label="Pull out">What happens if either side cancels, or the planner can't work your date.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>People</b></td><td data-label="Pull out">Who you'll talk to week to week. Who runs the day if your planner can't.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Record</b></td><td data-label="Pull out">Where decisions, vendor options and current versions live. Whether you get notes after calls.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Vendor money</b></td><td data-label="Pull out">Whether they take commissions, discounts or referral fees from vendors they recommend, and whether they tell you.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+   <tr><td><b>Fit</b></td><td data-label="Pull out">Weddings at your size, in your kind of venue.</td><td class="blank" data-label="Planner A"></td><td class="blank" data-label="Planner B"></td><td class="blank" data-label="Planner C"></td></tr>
+  </tbody>
+ </table>
+</div></section>
+
+<section id="example"><div class="wrap">
+ <h2><span>2.</span> The grid in use</h2>
+ <p class="note"><b>Illustrative only.</b> Both proposals and every figure below are invented to show the method.</p>
+ <table>
+  <thead><tr><th>Row</th><th>Planner A (invented)</th><th>Planner B (invented)</th></tr></thead>
+  <tbody>
+   <tr><td><b>Fee</b></td><td data-label="Planner A">$9,000 flat</td><td data-label="Planner B">12% of total budget</td></tr>
+   <tr><td><b>If the budget moves</b></td><td data-label="Planner A">Fee stays put</td><td data-label="Planner B">Fee moves with it</td></tr>
+   <tr><td><b>Rehearsal</b></td><td data-label="Planner A">Add-on, page 9</td><td data-label="Planner B">Included</td></tr>
+   <tr><td><b>Day-of assistants</b></td><td data-label="Planner A">Billed hourly</td><td data-label="Planner B">missing</td></tr>
+   <tr><td><b>Cancellation</b></td><td data-label="Planner A">Deposit non-refundable</td><td data-label="Planner B">missing</td></tr>
+  </tbody>
+ </table>
+ <p>B looks vaguer on page one. The grid complicates that. At a $90,000 budget, 12% is $10,800. If you end up at $120,000, it's $14,400, while A holds at $9,000. But A bills assistants by the hour and treats the rehearsal as extra, so neither fee tells you what you'll pay until you fill in A's hourly rate and B's two blanks.</p>
+</div></section>
+
+<section id="ai"><div class="wrap">
+ <h2><span>3.</span> Let AI fill it in</h2>
+ <p>Save every proposal to one shared folder your AI can read (call it Proposals), then paste this:</p>
+ <div class="prompt" id="prompt-text">Read the planner proposals in our Proposals folder. Fill in this comparison grid for each one: [paste grid]. Use only what's written in the proposals. If a proposal doesn't say, write "missing." Don't estimate or infer. Quote the exact line you used for every fee. Then list the questions we should send each planner to fill in the blanks.</div>
+ <button class="copy" data-copy="prompt" type="button">Copy the prompt</button>
+ <p>Why the rules: AI is dependable at pulling out what's on the page and shakier when it has to supply a number itself. In one vendor-run <a href="https://wedgenie.ai/research/ai-vendor-hallucination-test">test of five consumer assistants</a> (2026), only 24 of 128 starting prices they gave for venues matched the venue's own lowest published price. So make it quote its source, and check every cell against the original.</p>
+</div></section>
+
+<section id="scorecard"><div class="wrap">
+ <h2><span>4.</span> The interview scorecard</h2>
+ <p class="marks">Bring this to every call. After each answer, mark it: <b>S</b> specific (a name, a time frame, a real story), <b>V</b> vague, or <b>D</b> dodged. A planner with a column of S's runs a tight ship. A column of V's is a vibe.</p>
+ <table>
+  <thead><tr><th>Question</th><th>You want to hear</th><th>A</th><th>B</th><th>C</th></tr></thead>
+  <tbody>
+   <tr><td>Who will we talk to week to week, and how fast do you reply?</td><td data-label="You want to hear">A name and a time frame</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>Walk us through a normal week three months out.</td><td data-label="You want to hear">A sequence: vendor check-ins, budget review, a call with you</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>Where do decisions and the budget live, and how do we see them?</td><td data-label="You want to hear">A place you can open yourself</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>Tell us about a vendor who missed a deadline.</td><td data-label="You want to hear">A real story with a fix</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>Who's in charge on the day, and who's the backup?</td><td data-label="You want to hear">A named backup who's seen your file</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>What do we get when you recommend vendors? Any commissions?</td><td data-label="You want to hear">A shortlist with reasons, and a straight answer</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>What will you need from us, and by when?</td><td data-label="You want to hear">Specific decisions and deadlines</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+   <tr><td>Which parts will we end up doing ourselves?</td><td data-label="You want to hear">A plain list</td><td class="blank" data-label="A"></td><td class="blank" data-label="B"></td><td class="blank" data-label="C"></td></tr>
+  </tbody>
+ </table>
+ <p><b>After the calls:</b> save each transcript or your notes to a Meetings folder next to Proposals, and ask your AI: "Update the grid with anything [planner] confirmed on the call, and flag anything that contradicts their proposal."</p>
+ <p>The full guide: <a href="/decoded/compare-wedding-planner-proposals/">Who's planning the planner?</a> Once you've chosen, read <a href="/decoded/wedding-vendor-contract-checklist/">Before you wire the deposit</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">For Terms of Engagement subscribers. © 2026 Preface.</div></footer>
+<script>
+const grid=["\tPull out\tPlanner A\tPlanner B\tPlanner C"].concat([...document.querySelectorAll('#grid tbody tr')].map(r=>{const c=r.querySelectorAll('td');return c[0].innerText.trim()+"\t"+c[1].innerText.trim()+"\t\t\t"})).join("\n");
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.dataset.copy==='grid'?grid:document.getElementById('prompt-text').innerText;try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1600)}catch(e){b.textContent='Select and copy the text above'}}));
+</script>
+</body>
+</html>
